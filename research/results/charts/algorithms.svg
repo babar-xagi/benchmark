@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1450" viewBox="0 0 1024 1450" role="img" aria-labelledby="title desc">
+<title id="title">Algorithms benchmark results</title>
+<desc id="desc">Median milliseconds. Each pair uses its own scale. Shorter is better.</desc>
+<rect width="100%" height="100%" fill="#f6f8fb" rx="14"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#172f42">
+<text x="24" y="36" text-anchor="start" fill="#172f42" font-size="24" font-weight="700">Algorithms</text>
+<text x="24" y="65" text-anchor="start" fill="#172f42" font-size="16" font-weight="400">Median milliseconds · Shorter is better · Compare bars within each row</text>
+<rect x="732" y="23" width="16" height="16" fill="#b22b50" rx="3"/>
+<text x="756" y="37" text-anchor="start" fill="#172f42" font-size="17" font-weight="700">Blood O3</text>
+<rect x="871" y="23" width="16" height="16" fill="#007667" rx="3"/>
+<text x="895" y="37" text-anchor="start" fill="#172f42" font-size="17" font-weight="700">Zig Fast</text>
+<path d="M24 83 H1000" stroke="#d9e3eb"/>
+<text x="25" y="116" text-anchor="start" fill="#537086" font-size="15" font-weight="700">34</text>
+<text x="76" y="106" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Binary search</text>
+<text x="76" y="126" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">8,192</text>
+<rect x="340" y="93" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="106" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.62345</text>
+<rect x="340" y="114" width="507.656" height="15" rx="2" fill="#007667"/>
+<text x="996" y="127" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.61100</text>
+<path d="M24 139 H1000" stroke="#d9e3eb"/>
+<text x="25" y="172" text-anchor="start" fill="#537086" font-size="15" font-weight="700">48</text>
+<text x="76" y="162" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Binary search</text>
+<text x="76" y="182" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">65,536</text>
+<rect x="340" y="149" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="162" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">8.13785</text>
+<rect x="340" y="170" width="499.633" height="15" rx="2" fill="#007667"/>
+<text x="996" y="183" text-anchor="end" fill="#007667" font-size="16" font-weight="700">7.84930</text>
+<path d="M24 195 H1000" stroke="#d9e3eb"/>
+<text x="25" y="228" text-anchor="start" fill="#537086" font-size="15" font-weight="700">62</text>
+<text x="76" y="218" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Binary search</text>
+<text x="76" y="238" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">262,144</text>
+<rect x="340" y="205" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="218" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">44.25760</text>
+<rect x="340" y="226" width="504.365" height="15" rx="2" fill="#007667"/>
+<text x="996" y="239" text-anchor="end" fill="#007667" font-size="16" font-weight="700">43.09260</text>
+<path d="M24 251 H1000" stroke="#d9e3eb"/>
+<text x="25" y="284" text-anchor="start" fill="#537086" font-size="15" font-weight="700">39</text>
+<text x="76" y="274" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Counting sort</text>
+<text x="76" y="294" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">8,192</text>
+<rect x="340" y="261" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="274" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.00990</text>
+<rect x="340" y="282" width="402.889" height="15" rx="2" fill="#007667"/>
+<text x="996" y="295" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.00770</text>
+<path d="M24 307 H1000" stroke="#d9e3eb"/>
+<text x="25" y="340" text-anchor="start" fill="#537086" font-size="15" font-weight="700">53</text>
+<text x="76" y="330" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Counting sort</text>
+<text x="76" y="350" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">65,536</text>
+<rect x="340" y="317" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="330" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.07240</text>
+<rect x="340" y="338" width="514.065" height="15" rx="2" fill="#007667"/>
+<text x="996" y="351" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.07185</text>
+<path d="M24 363 H1000" stroke="#d9e3eb"/>
+<text x="25" y="396" text-anchor="start" fill="#537086" font-size="15" font-weight="700">67</text>
+<text x="76" y="386" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Counting sort</text>
+<text x="76" y="406" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">262,144</text>
+<rect x="340" y="373" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="386" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.36480</text>
+<rect x="340" y="394" width="517.361" height="15" rx="2" fill="#007667"/>
+<text x="996" y="407" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.36435</text>
+<path d="M24 419 H1000" stroke="#d9e3eb"/>
+<text x="25" y="452" text-anchor="start" fill="#537086" font-size="15" font-weight="700">43</text>
+<text x="76" y="442" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Heapsort ascending</text>
+<text x="76" y="462" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">8,192</text>
+<rect x="340" y="429" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="442" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.38895</text>
+<rect x="340" y="450" width="517.734" height="15" rx="2" fill="#007667"/>
+<text x="996" y="463" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.38875</text>
+<path d="M24 475 H1000" stroke="#d9e3eb"/>
+<text x="25" y="508" text-anchor="start" fill="#537086" font-size="15" font-weight="700">57</text>
+<text x="76" y="498" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Heapsort ascending</text>
+<text x="76" y="518" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">65,536</text>
+<rect x="340" y="485" width="504.978" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="498" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">2.94520</text>
+<rect x="340" y="506" width="518.000" height="15" rx="2" fill="#007667"/>
+<text x="996" y="519" text-anchor="end" fill="#007667" font-size="16" font-weight="700">3.02115</text>
+<path d="M24 531 H1000" stroke="#d9e3eb"/>
+<text x="25" y="564" text-anchor="start" fill="#537086" font-size="15" font-weight="700">71</text>
+<text x="76" y="554" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Heapsort ascending</text>
+<text x="76" y="574" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">262,144</text>
+<rect x="340" y="541" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="554" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">13.97295</text>
+<rect x="340" y="562" width="511.854" height="15" rx="2" fill="#007667"/>
+<text x="996" y="575" text-anchor="end" fill="#007667" font-size="16" font-weight="700">13.80715</text>
+<path d="M24 587 H1000" stroke="#d9e3eb"/>
+<text x="25" y="620" text-anchor="start" fill="#537086" font-size="15" font-weight="700">44</text>
+<text x="76" y="610" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Heapsort duplicates</text>
+<text x="76" y="630" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">8,192</text>
+<rect x="340" y="597" width="510.102" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="610" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.51025</text>
+<rect x="340" y="618" width="518.000" height="15" rx="2" fill="#007667"/>
+<text x="996" y="631" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.51815</text>
+<path d="M24 643 H1000" stroke="#d9e3eb"/>
+<text x="25" y="676" text-anchor="start" fill="#537086" font-size="15" font-weight="700">58</text>
+<text x="76" y="666" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Heapsort duplicates</text>
+<text x="76" y="686" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">65,536</text>
+<rect x="340" y="653" width="494.391" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="666" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">3.34955</text>
+<rect x="340" y="674" width="518.000" height="15" rx="2" fill="#007667"/>
+<text x="996" y="687" text-anchor="end" fill="#007667" font-size="16" font-weight="700">3.50950</text>
+<path d="M24 699 H1000" stroke="#d9e3eb"/>
+<text x="25" y="732" text-anchor="start" fill="#537086" font-size="15" font-weight="700">72</text>
+<text x="76" y="722" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Heapsort duplicates</text>
+<text x="76" y="742" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">262,144</text>
+<rect x="340" y="709" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="722" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">15.33780</text>
+<rect x="340" y="730" width="514.562" height="15" rx="2" fill="#007667"/>
+<text x="996" y="743" text-anchor="end" fill="#007667" font-size="16" font-weight="700">15.23600</text>
+<path d="M24 755 H1000" stroke="#d9e3eb"/>
+<text x="25" y="788" text-anchor="start" fill="#537086" font-size="15" font-weight="700">42</text>
+<text x="76" y="778" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Heapsort random</text>
+<text x="76" y="798" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">8,192</text>
+<rect x="340" y="765" width="512.750" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="778" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.54695</text>
+<rect x="340" y="786" width="518.000" height="15" rx="2" fill="#007667"/>
+<text x="996" y="799" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.55255</text>
+<path d="M24 811 H1000" stroke="#d9e3eb"/>
+<text x="25" y="844" text-anchor="start" fill="#537086" font-size="15" font-weight="700">56</text>
+<text x="76" y="834" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Heapsort random</text>
+<text x="76" y="854" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">65,536</text>
+<rect x="340" y="821" width="483.015" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="834" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">5.69230</text>
+<rect x="340" y="842" width="518.000" height="15" rx="2" fill="#007667"/>
+<text x="996" y="855" text-anchor="end" fill="#007667" font-size="16" font-weight="700">6.10460</text>
+<path d="M24 867 H1000" stroke="#d9e3eb"/>
+<text x="25" y="900" text-anchor="start" fill="#537086" font-size="15" font-weight="700">70</text>
+<text x="76" y="890" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Heapsort random</text>
+<text x="76" y="910" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">262,144</text>
+<rect x="340" y="877" width="492.889" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="890" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">27.09455</text>
+<rect x="340" y="898" width="518.000" height="15" rx="2" fill="#007667"/>
+<text x="996" y="911" text-anchor="end" fill="#007667" font-size="16" font-weight="700">28.47495</text>
+<path d="M24 923 H1000" stroke="#d9e3eb"/>
+<text x="25" y="956" text-anchor="start" fill="#537086" font-size="15" font-weight="700">31</text>
+<text x="76" y="946" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Histogram</text>
+<text x="76" y="966" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">8,192</text>
+<rect x="340" y="933" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="946" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.00560</text>
+<rect x="340" y="954" width="476.375" height="15" rx="2" fill="#007667"/>
+<text x="996" y="967" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.00515</text>
+<path d="M24 979 H1000" stroke="#d9e3eb"/>
+<text x="25" y="1012" text-anchor="start" fill="#537086" font-size="15" font-weight="700">45</text>
+<text x="76" y="1002" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Histogram</text>
+<text x="76" y="1022" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">65,536</text>
+<rect x="340" y="989" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="1002" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.04870</text>
+<rect x="340" y="1010" width="451.522" height="15" rx="2" fill="#007667"/>
+<text x="996" y="1023" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.04245</text>
+<path d="M24 1035 H1000" stroke="#d9e3eb"/>
+<text x="25" y="1068" text-anchor="start" fill="#537086" font-size="15" font-weight="700">59</text>
+<text x="76" y="1058" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Histogram</text>
+<text x="76" y="1078" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">262,144</text>
+<rect x="340" y="1045" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="1058" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.23275</text>
+<rect x="340" y="1066" width="487.287" height="15" rx="2" fill="#007667"/>
+<text x="996" y="1079" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.21895</text>
+<path d="M24 1091 H1000" stroke="#d9e3eb"/>
+<text x="25" y="1124" text-anchor="start" fill="#537086" font-size="15" font-weight="700">32</text>
+<text x="76" y="1114" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Prefix scan</text>
+<text x="76" y="1134" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">8,192</text>
+<rect x="340" y="1101" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="1114" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.00530</text>
+<rect x="340" y="1122" width="337.189" height="15" rx="2" fill="#007667"/>
+<text x="996" y="1135" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.00345</text>
+<path d="M24 1147 H1000" stroke="#d9e3eb"/>
+<text x="25" y="1180" text-anchor="start" fill="#537086" font-size="15" font-weight="700">46</text>
+<text x="76" y="1170" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Prefix scan</text>
+<text x="76" y="1190" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">65,536</text>
+<rect x="340" y="1157" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="1170" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.04630</text>
+<rect x="340" y="1178" width="428.497" height="15" rx="2" fill="#007667"/>
+<text x="996" y="1191" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.03830</text>
+<path d="M24 1203 H1000" stroke="#d9e3eb"/>
+<text x="25" y="1236" text-anchor="start" fill="#537086" font-size="15" font-weight="700">60</text>
+<text x="76" y="1226" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Prefix scan</text>
+<text x="76" y="1246" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">262,144</text>
+<rect x="340" y="1213" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="1226" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.24070</text>
+<rect x="340" y="1234" width="475.712" height="15" rx="2" fill="#007667"/>
+<text x="996" y="1247" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.22105</text>
+<path d="M24 1259 H1000" stroke="#d9e3eb"/>
+<text x="25" y="1292" text-anchor="start" fill="#537086" font-size="15" font-weight="700">73</text>
+<text x="76" y="1282" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Prime sieve</text>
+<text x="76" y="1302" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">100,000</text>
+<rect x="340" y="1269" width="451.801" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="1282" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.10715</text>
+<rect x="340" y="1290" width="518.000" height="15" rx="2" fill="#007667"/>
+<text x="996" y="1303" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.12285</text>
+<path d="M24 1315 H1000" stroke="#d9e3eb"/>
+<text x="25" y="1348" text-anchor="start" fill="#537086" font-size="15" font-weight="700">74</text>
+<text x="76" y="1338" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Prime sieve</text>
+<text x="76" y="1358" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">500,000</text>
+<rect x="340" y="1325" width="471.232" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="1338" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.74260</text>
+<rect x="340" y="1346" width="518.000" height="15" rx="2" fill="#007667"/>
+<text x="996" y="1359" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.81630</text>
+<path d="M24 1371 H1000" stroke="#d9e3eb"/>
+<text x="25" y="1404" text-anchor="start" fill="#537086" font-size="15" font-weight="700">75</text>
+<text x="76" y="1394" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Prime sieve</text>
+<text x="76" y="1414" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">2,000,000</text>
+<rect x="340" y="1381" width="467.043" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="1394" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">3.70695</text>
+<rect x="340" y="1402" width="518.000" height="15" rx="2" fill="#007667"/>
+<text x="996" y="1415" text-anchor="end" fill="#007667" font-size="16" font-weight="700">4.11140</text>
+</g>
+</svg>

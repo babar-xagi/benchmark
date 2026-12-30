@@ -1,0 +1,193 @@
+namespace bloodlang
+
+// The driver supplies disjoint buffers and valid sizes. Integer math is modulo 2^64.
+@export("bench_mix")
+@overflow(wrap)
+pub fn mix(n: u64, seed: u64) -> u64 {
+    let x = seed
+    for i in 0u64..n {
+        x = (x ^ (x >> 17)) * 1664525 + i
+    }
+    x
+}
+
+@export("bench_lanes")
+@overflow(wrap)
+pub fn lanes(n: u64, seed: u64) -> u64 {
+    let a = seed
+    let b = seed + 1
+    let c = seed + 2
+    let d = seed + 3
+    for i in 0u64..n {
+        a = (a ^ (a >> 17)) * 1664525 + i
+        b = (b ^ (b >> 17)) * 1664525 + i
+        c = (c ^ (c >> 17)) * 1664525 + i
+        d = (d ^ (d >> 17)) * 1664525 + i
+    }
+    a ^ b ^ c ^ d
+}
+
+@export("bench_divide")
+@overflow(wrap)
+pub fn divide(n: u64, seed: u64) -> u64 {
+    let x = seed
+    for i in 0u64..n {
+        x = (x * 1664525 + i) / ((i & 255) + 3)
+    }
+    x
+}
+
+@export("bench_real")
+pub fn real(n: u64, seed: f64) -> f64 {
+    let x = seed
+    for _ in 0u64..n {
+        x = 0.0000000001 + 0.999999999 * x
+    }
+    x
+}
+
+@export("bench_select")
+@overflow(wrap)
+pub fn select(a: [u64], threshold: u64) -> u64 {
+    let x = 0u64
+    for v in a {
+        if v < threshold { x = x + v } else { x = x ^ v }
+    }
+    x
+}
+
+@export("bench_sum")
+@overflow(wrap)
+pub fn sum(a: [u64], passes: u64) -> u64 {
+    let x = 0u64
+    for _ in 0u64..passes {
+        for v in a { x = x + v }
+    }
+    x
+}
+
+@export("bench_chase")
+pub fn chase(a: [u64], n: u64) -> u64 {
+    let x = 0u64
+    for _ in 0u64..n { x = a[x] }
+    x
+}
+
+@export("bench_triad")
+pub fn triad(a: [f64], b: [f64], mut c: [f64]) {
+    for i in 0u64..a.len() {
+        c[i] = a[i] + 3.0 * b[i]
+    }
+}
+
+@export("bench_naive")
+@overflow(wrap)
+pub fn naive(n: u64, a: [f64], b: [f64], mut c: [f64]) {
+    for i in 0u64..n {
+        for j in 0u64..n {
+            let x = c[i*n+j]
+            for k in 0u64..n { x = x + a[i*n+k] * b[k*n+j] }
+            c[i*n+j] = x
+        }
+    }
+}
+
+@export("bench_matrix")
+@overflow(wrap)
+pub fn matrix(n: u64, a: [f64], b: [f64], mut c: [f64]) {
+    for i in 0u64..n {
+        for k in 0u64..n {
+            let v = a[i*n+k]
+            for j in 0u64..n {
+                c[i*n+j] = c[i*n+j] + v * b[k*n+j]
+            }
+        }
+    }
+}
+
+@export("bench_tiled")
+@overflow(wrap)
+pub fn tiled(n: u64, a: [f64], b: [f64], mut c: [f64]) {
+    let ii = 0u64
+    while ii < n {
+        let kk = 0u64
+        while kk < n {
+            let jj = 0u64
+            while jj < n {
+                let ie = if ii + 32 < n { ii + 32 } else { n }
+                let ke = if kk + 32 < n { kk + 32 } else { n }
+                let je = if jj + 32 < n { jj + 32 } else { n }
+                for i in ii..ie {
+                    for k in kk..ke {
+                        let v = a[i*n+k]
+                        for j in jj..je {
+                            c[i*n+j] = c[i*n+j] + v * b[k*n+j]
+                        }
+                    }
+                }
+                jj = jj + 32
+            }
+            kk = kk + 32
+        }
+        ii = ii + 32
+    }
+}
+
+@export("bench_sieve")
+@overflow(wrap)
+pub fn sieve(mut composite: [u8]) -> u64 {
+    let n = composite.len()
+    let p = 2u64
+    while p*p < n {
+        if composite[p] == 0 {
+            let j = p*p
+            while j < n {
+                composite[j] = 1
+                j = j + p
+            }
+        }
+        p = p + 1
+    }
+    let count = 0u64
+    for i in 2u64..n {
+        if composite[i] == 0 { count = count + 1 }
+    }
+    count
+}
+
+@overflow(wrap)
+priv fn sift(mut a: [u64], start: u64, end: u64) {
+    let i = start
+    while 2*i+1 < end {
+        let j = 2*i+1
+        if j+1 < end && a[j] < a[j+1] { j = j+1 }
+        if a[i] >= a[j] { break }
+        let tmp = a[i]
+        a[i] = a[j]
+        a[j] = tmp
+        i = j
+    }
+}
+
+@export("bench_sort")
+@overflow(wrap)
+pub fn sort(mut a: [u64]) {
+    let size = a.len()
+    let i = size/2
+    while i > 0 {
+        i = i-1
+        sift(mut a, i, size)
+    }
+    let end = a.len()
+    while end > 1 {
+        end = end-1
+        let tmp = a[0]
+        a[0] = a[end]
+        a[end] = tmp
+        sift(mut a, 0, end)
+    }
+}
+
+test "mix has a loop dependency" {
+    assert mix(1, 7) == 11651675
+}

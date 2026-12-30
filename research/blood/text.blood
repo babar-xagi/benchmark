@@ -1,0 +1,62 @@
+namespace bloodlang
+
+@export("bench_bytes")
+@overflow(wrap)
+pub fn bytes(op: u64, a: [u8], mut out: [u8]) -> u64 {
+    let n = a.len()
+    let count = 0u64
+    if op == 0 {
+        for i in 0u64..n {
+            let x = a[i]
+            out[i] = if x >= 97 && x <= 122 { x-32 } else { x }
+        }
+    } else if op == 1 {
+        let word = false
+        for x in a {
+            if x > 32 && !word { count = count+1 }
+            word = x > 32
+        }
+    } else if op == 2 {
+        for i in 0u64..(n-2) {
+            if a[i] == 103 && a[i+1] == 101 && a[i+2] == 116 { count = count+1 }
+        }
+    } else if op == 3 {
+        let x = 0u64
+        for v in a {
+            if v == 44 || v == 10 {
+                count = count+x
+                x = 0
+            } else { x = x*10+v.to_u64()-48 }
+        }
+    } else if op == 4 {
+        let start = true
+        for x in a {
+            if start && x == 53 { count = count+1 }
+            start = x == 10
+        }
+    } else if op == 5 {
+        let i = 0u64
+        while i < n {
+            let j = i+1
+            while j < n && j-i < 255 && a[j] == a[i] { j = j+1 }
+            out[count] = (j-i).to_u8()
+            out[count+1] = a[i]
+            count = count+2
+            i = j
+        }
+    } else if op == 6 {
+        for i in 0u64..n { out[i] = if a[i] >= 128 { 255u8 } else { 0u8 } }
+    } else if op == 7 {
+        for v in a { if (v & 192) != 128 { count = count+1 } }
+    } else {
+        let quoted = false
+        let escaped = false
+        for v in a {
+            if quoted || v > 32 { out[count] = v
+                count = count+1 }
+            if v == 34 && !escaped { quoted = !quoted }
+            escaped = v == 92 && !escaped
+        }
+    }
+    count
+}

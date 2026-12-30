@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="330" viewBox="0 0 1024 330" role="img" aria-labelledby="title desc">
+<title id="title">Scalability benchmark results</title>
+<desc id="desc">Median milliseconds. Each pair uses its own scale. Shorter is better.</desc>
+<rect width="100%" height="100%" fill="#f6f8fb" rx="14"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#172f42">
+<text x="24" y="36" text-anchor="start" fill="#172f42" font-size="24" font-weight="700">Scalability</text>
+<text x="24" y="65" text-anchor="start" fill="#172f42" font-size="16" font-weight="400">Median milliseconds · Shorter is better · Compare bars within each row</text>
+<rect x="732" y="23" width="16" height="16" fill="#b22b50" rx="3"/>
+<text x="756" y="37" text-anchor="start" fill="#172f42" font-size="17" font-weight="700">Blood O3</text>
+<rect x="871" y="23" width="16" height="16" fill="#007667" rx="3"/>
+<text x="895" y="37" text-anchor="start" fill="#172f42" font-size="17" font-weight="700">Zig Fast</text>
+<path d="M24 83 H1000" stroke="#d9e3eb"/>
+<text x="25" y="116" text-anchor="start" fill="#537086" font-size="15" font-weight="700">171</text>
+<text x="76" y="106" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Fixed work</text>
+<text x="76" y="126" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">1 worker</text>
+<rect x="340" y="93" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="106" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">4.52480</text>
+<rect x="340" y="114" width="506.649" height="15" rx="2" fill="#007667"/>
+<text x="996" y="127" text-anchor="end" fill="#007667" font-size="16" font-weight="700">4.42565</text>
+<path d="M24 139 H1000" stroke="#d9e3eb"/>
+<text x="25" y="172" text-anchor="start" fill="#537086" font-size="15" font-weight="700">173</text>
+<text x="76" y="162" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Fixed work</text>
+<text x="76" y="182" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">2 workers</text>
+<rect x="340" y="149" width="505.108" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="162" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">2.24110</text>
+<rect x="340" y="170" width="518.000" height="15" rx="2" fill="#007667"/>
+<text x="996" y="183" text-anchor="end" fill="#007667" font-size="16" font-weight="700">2.29830</text>
+<path d="M24 195 H1000" stroke="#d9e3eb"/>
+<text x="25" y="228" text-anchor="start" fill="#537086" font-size="15" font-weight="700">175</text>
+<text x="76" y="218" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Fixed work</text>
+<text x="76" y="238" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">4 workers</text>
+<rect x="340" y="205" width="517.640" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="218" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">1.29560</text>
+<rect x="340" y="226" width="518.000" height="15" rx="2" fill="#007667"/>
+<text x="996" y="239" text-anchor="end" fill="#007667" font-size="16" font-weight="700">1.29650</text>
+<path d="M24 251 H1000" stroke="#d9e3eb"/>
+<text x="25" y="284" text-anchor="start" fill="#537086" font-size="15" font-weight="700">177</text>
+<text x="76" y="274" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Fixed work</text>
+<text x="76" y="294" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">8 workers</text>
+<rect x="340" y="261" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="274" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.79990</text>
+<rect x="340" y="282" width="513.143" height="15" rx="2" fill="#007667"/>
+<text x="996" y="295" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.79240</text>
+</g>
+</svg>

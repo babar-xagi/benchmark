@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="162" viewBox="0 0 1024 162" role="img" aria-labelledby="title desc">
+<title id="title">Binary size benchmark results</title>
+<desc id="desc">Stripped bytes. Each pair uses its own scale. Shorter is better.</desc>
+<rect width="100%" height="100%" fill="#f6f8fb" rx="14"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#172f42">
+<text x="24" y="36" text-anchor="start" fill="#172f42" font-size="24" font-weight="700">Binary size</text>
+<text x="24" y="65" text-anchor="start" fill="#172f42" font-size="16" font-weight="400">Stripped bytes · Shorter is better · Compare bars within each row</text>
+<rect x="732" y="23" width="16" height="16" fill="#b22b50" rx="3"/>
+<text x="756" y="37" text-anchor="start" fill="#172f42" font-size="17" font-weight="700">Blood O3</text>
+<rect x="871" y="23" width="16" height="16" fill="#007667" rx="3"/>
+<text x="895" y="37" text-anchor="start" fill="#172f42" font-size="17" font-weight="700">Zig Fast</text>
+<path d="M24 83 H1000" stroke="#d9e3eb"/>
+<text x="25" y="116" text-anchor="start" fill="#537086" font-size="15" font-weight="700">185</text>
+<text x="76" y="106" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Stripped ELF</text>
+<text x="76" y="126" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">tiny CLI</text>
+<rect x="340" y="93" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="106" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">112,976</text>
+<rect x="340" y="114" width="24.502" height="15" rx="2" fill="#007667"/>
+<text x="996" y="127" text-anchor="end" fill="#007667" font-size="16" font-weight="700">5,344</text>
+</g>
+</svg>

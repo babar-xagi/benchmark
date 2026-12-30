@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blood vs Zig • Native benchmark results</title>
+<style>
+*{box-sizing:border-box}
+:root{--blood:#ac254a;--zig:#007464;--ink:#132e40;--muted:#526979;--line:#d8e1e6;--mix:#64758a}
+body{margin:0;background:#f4f7f8;color:var(--ink);font:15px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1240px,96%);margin:auto;padding:36px 0 64px}
+header{padding-bottom:14px}header strong,.kicker{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--zig)}
+h1,h2,h3,p{margin:.3rem 0 .6rem}h1{font-size:clamp(34px,5vw,54px);line-height:1.05;letter-spacing:-.05em}
+h2{font-size:24px;letter-spacing:-.03em}h3{font-size:17px}
+p,small,li{color:var(--muted)}
+a{color:#046664}
+nav{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px}
+section,.box{background:white;border:1px solid var(--line);padding:20px 22px;border-radius:13px;margin:14px 0}
+#stats{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.stat{background:white;border:1px solid var(--line);border-radius:10px;padding:13px 18px}
+.stat b{display:block;font-size:26px}
+.Blood{color:var(--blood)}.Zig{color:var(--zig)}.Mixed{color:var(--mix)}
+.legend{display:flex;align-items:center;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin:.6rem 0}
+button,select,input{font:inherit;color:inherit;padding:7px 10px;border:1px solid #c9d7dd;background:white;border-radius:7px;max-width:100%}
+button,select,summary{cursor:pointer}button:hover,button:focus-visible,summary:hover,.selected{background:#edf5f6}
+#categories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px 34px}
+.cat{display:grid;grid-template-columns:112px auto 72px 65px;gap:9px;align-items:center;text-align:left;font-size:14px;border:0;border-bottom:1px solid #e5ebef;border-radius:0;padding:8px 0}
+.cat span:last-child{text-align:right}
+.axis{position:relative;height:16px;background:linear-gradient(90deg,#f1f7f6 49.7%,#9aadb7 49.7% 50.3%,#f9f3f6 50.3%)}
+.axis i{position:absolute;top:3px;height:10px;background:currentColor;opacity:.85}
+.axis s{position:absolute;top:7px;height:2px;background:#233c4f}
+.controls{display:flex;gap:9px;flex-wrap:wrap;align-items:center;padding:12px 0}
+.controls input{flex:1;min-width:160px}
+.controls label{font-size:13px}.controls select{font-size:14px}
+#rows details{border-top:1px solid var(--line)}
+summary::-webkit-details-marker{display:none}
+.case{display:grid;grid-template-columns:minmax(210px,1.7fr) minmax(140px,1.6fr) 110px 110px 116px 76px;gap:12px;align-items:center;padding:10px 6px;font-size:14px;list-style:none}
+.case small{display:block}.case>span:nth-child(n+3){text-align:right}
+.case>b:before{content:"＋";display:inline-block;width:23px;color:var(--muted)}
+details[open] .case>b:before{content:"−"}
+.case em{font-size:12px;color:var(--muted);font-style:normal;display:block;font-weight:400;padding-left:23px}
+.cols{font-weight:600;background:#f3f7f9}
+.bars{display:grid;gap:4px}
+.bars i{height:9px;border-radius:2px;background:currentColor}
+.extra{display:grid;grid-template-columns:1fr 1fr;gap:28px;background:#f8fafb;padding:18px;border-radius:7px;margin-bottom:9px}
+.extra>*{min-width:0;overflow:auto}
+table{border-collapse:collapse;font-size:13px;width:100%}td,th{text-align:right;border-bottom:1px solid var(--line);padding:5px 7px}td:first-child,th:first-child{text-align:left}
+svg{width:100%;display:block}
+#observations{display:grid;gap:12px 24px;grid-template-columns:1fr 1fr}#observations article{border-left:3px solid #bad1d8;padding:0 14px}
+#methods li{margin-bottom:8px}
+@media(max-width:980px){#categories{grid-template-columns:1fr}.case{grid-template-columns:2fr 1fr 90px 90px 80px 60px;gap:6px}.extra{grid-template-columns:1fr}#stats{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:730px){main{width:96%;padding-top:20px}section{padding:14px 10px}#stats{grid-template-columns:1fr 1fr}.stat{padding:9px}.cat{grid-template-columns:98px auto 60px 50px;gap:5px;font-size:13px}.case{display:grid;grid-template-columns:1fr 1fr 1fr 52px;font-size:13px}.case>:first-child{grid-column:1/-1}.case>:nth-child(2){grid-column:1/-1}.case>span:nth-child(n+3){text-align:left}.cols span:nth-child(-n+2){display:none}#observations{grid-template-columns:1fr}.extra{padding:8px}.case em{padding-left:0}}
+</style>
+</head>
+<body>
+<main>
+<header><strong id="run"></strong>
+<h1>Blood <span style="font-weight:350;color:#78909d">vs</span> Zig</h1>
+<p id="env"></p>
+<nav><a href="#overview">Categories</a><a href="#tests">Explore cases</a><a href="#analysis">Findings</a><a href="#methods">Method</a><a href="summary.csv">Summary CSV</a><a href="raw.csv">Raw samples</a><a href="report.json">JSON</a></nav>
+</header>
+<div id="stats"></div>
+<section id="overview">
+<h2>Relative throughput by category</h2>
+<p>Each family gets equal weight. Select a category to inspect its cases. Lines show 95% paired intervals on a log scale.</p>
+<div class="legend"><b class="Zig">← Zig faster</b><span>Center = 1×</span><b class="Blood">Blood faster →</b><span>Gray indicates a mixed result. Binary size compares bytes.</span></div>
+<div id="categories"></div>
+</section>
+<section id="tests">
+<h2>Explore the measurements</h2>
+<div class="controls">
+<input type="search" id="search" placeholder="Search a test or input size" aria-label="Search cases">
+<select id="category" aria-label="Category"><option value="">All categories</option></select>
+<select id="lead" aria-label="Lead"><option value="">Any result</option><option>Blood</option><option>Zig</option><option>Mixed</option></select>
+<select id="metric" aria-label="Metric"></select>
+<select id="sort" aria-label="Sort"><option value="default">Run order</option><option value="blood">Blood advantage</option><option value="zig">Zig advantage</option><option value="gap">Largest gap</option></select>
+<button id="clear">Reset</button>
+</div>
+<p id="info"></p>
+<div class="case cols"><span>Workload / input</span><span>Scale per row</span><span class="Blood">Blood</span><span class="Zig">Zig</span><span>Z/B time</span><span>Lead</span></div>
+<div id="rows"></div>
+</section>
+<section id="analysis"><h2>Bottlenecks and next experiments</h2><div id="observations"></div></section>
+<section id="methods"><h2>Method and limitations</h2><ul id="notes"></ul>
+<p>Energy efficiency · N/A &nbsp; | &nbsp; <a href="../README.md">Full protocol</a> · <a href="machine.json">Run metadata</a> · <a href="samples.json">Raw JSON</a></p></section>
+</main>
+<script>
+const data=@@DATA@@;
+const $=id=>document.getElementById(id);
+const fmt=(v,p=3)=>v==null?"N/A":v.toLocaleString("en-US",{maximumFractionDigits:p});
+const digits=(v,p=2)=>v==null?"N/A":v.toFixed(p);
+const esc=x=>String(x).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;");
+const metrics={
+ median_ns:["Median time · ms",1e-6],p95_ns:["P95 time · ms",1e-6],ns_per_unit:["Amortized ns / unit",1],
+ throughput_s:["Throughput · units/s",1],rss_kib:["Peak RSS · KiB",1],cycles:["Cycles",1],
+ instructions:["Instructions",1],cache_misses:["Cache misses",1],ipc:["Instructions / cycle",1],
+ alloc_calls:["Allocation calls",1],alloc_bytes:["Bytes requested",1],mad_ns:["Median absolute deviation · µs",.001],
+ mean_ns:["Mean · ms",1e-6],sd_ns:["Standard deviation · ms",1e-6],bytes:["Binary size · bytes",1]
+};
+const cases=data.cases, cats=data.categories, m=data.machine;
+$("run").textContent=m.started.slice(0,10)+" UTC  /  NATIVE BENCHMARKS";
+$("env").textContent=m.cpu+" · "+m.system+" · "+m.versions.blood.split(" (")[0]+" O3 · Zig "+m.versions.zig+" ReleaseFast";
+const score=["Blood","Zig","Mixed"].map(x=>[cases.filter(c=>c.winner===x).length,x==="Mixed"?"Mixed cases":x+" leads",x]);
+$("stats").innerHTML=[[cases.length,"Matched cases",""],[data.observations.toLocaleString("en-US"),"Observations",""],...score].map(([v,t,k])=>'<div class="stat"><b class="'+k+'">'+v+'</b>'+t+'</div>').join("");
+$("notes").innerHTML=data.notes.map(n=>"<li>"+esc(n)+"</li>").join("");
+$("observations").innerHTML=data.findings.map(([h,t])=>"<article><h3>"+esc(h)+"</h3><p>"+esc(t)+"</p></article>").join("");
+const domain=Math.max(...cats.flatMap(c=>[c.ratio,...(c.ci||[])].map(x=>Math.abs(Math.log(x)))));
+const pos=x=>50+48*Math.log(x)/domain;
+for(const c of cats){
+ const b=document.createElement("button"),v=pos(c.ratio),ci=c.ci||[c.ratio,c.ratio];
+ b.className="cat "+c.winner;
+ b.innerHTML='<b>'+esc(c.category)+'</b><span class="axis"><i style="left:'+Math.min(v,50)+'%;width:'+Math.abs(50-v)+'%"></i><s style="left:'+pos(ci[0])+'%;width:'+(pos(ci[1])-pos(ci[0]))+'%"></s></span><span>'+digits(c.ratio)+'×</span><span>'+c.winner+'</span>';
+ b.title=c.count+" cases, "+c.families+" families. Interval "+(c.ci?c.ci.map(x=>digits(x,3)).join(" – "):"N/A");
+ b.onclick=()=>{reset();$("category").value=c.category;show();$("tests").scrollIntoView()};
+ $("categories").append(b);
+ $("category").append(new Option(c.category+" ("+c.count+")",c.category));
+}
+for(const [k,[label]] of Object.entries(metrics)) $("metric").append(new Option(label,k));
+$("metric").value="median_ns";
+function display(v,k){
+ if(v==null)return "N/A";
+ const x=v*metrics[k][1];
+ return x>0&&x<.001?x.toPrecision(3):fmt(x,x>=100?2:5);
+}
+function plot(c){
+ if(!c.ci)return "<p>Stripped executable size is measured once.</p>";
+ const {blood,zig}=c.samples, peak=Math.max(...blood,...zig);
+ const W=480,y=x=>178-156*x/peak;
+ let svg='<svg viewBox="0 0 580 220" role="img" aria-label="Round timings, milliseconds"><path d="M78 22 V178 H558" stroke="#91a4ae" fill="none"/>';
+ for(let i=0;i<4;i++){
+  const v=i*peak/3;
+  svg+='<text x="70" y="'+(y(v)+5)+'" text-anchor="end" fill="#526979" font-size="13">'+display(v,"median_ns")+'</text><path stroke="#dbe4e9" d="M78 '+y(v)+' H558"/>';
+ }
+ for(const [values,color] of [[blood,"#ac254a"],[zig,"#007464"]]){
+  let pts=values.map((v,i)=>[78+i*W/Math.max(1,values.length-1),y(v)]);
+  svg+='<polyline stroke="'+color+'" stroke-width="2" fill="none" points="'+pts.map(p=>p.join(",")).join(" ")+'"/>';
+  pts.forEach(([x,y],i)=>{svg+='<circle fill="'+color+'" r="3" cx="'+x+'" cy="'+y+'"><title>Round '+(i+1)+' · '+display(values[i],"median_ns")+' ms</title></circle>'});
+ }
+ return svg+'<text x="78" y="204">Round 1</text><text x="558" y="204" text-anchor="end">Round '+c.pairs+'</text></svg>';
+}
+function inspect(c){
+ const keys=c.ci?Object.keys(metrics).filter(k=>k!=="bytes"):["bytes"];
+ const table=keys.map(k=>'<tr><td>'+metrics[k][0]+'</td><td>'+display(c.blood[k],k)+'</td><td>'+display(c.zig[k],k)+'</td></tr>').join("");
+ const extra=c.ci?'<p>95% interval · '+c.ci.map(x=>digits(x,3)).join(' – ')+'×</p><p>Paired wins · Blood '+c.blood_wins+' / Zig '+c.zig_wins+' / ties '+(c.pairs-c.blood_wins-c.zig_wins)+'</p>':"";
+ return '<div><h3>Case '+c.id+' · '+(c.ci?"Wall time in ms":"ELF file")+'</h3>'+plot(c)+extra+'<p>Work per sample · '+fmt(c.work)+' '+esc(c.unit)+'</p></div><div><table><tr><th>Metric</th><th class="Blood">Blood</th><th class="Zig">Zig</th></tr>'+table+'</table></div>';
+}
+function reset(){
+ for(const id of ["category","lead","search"])$(id).value="";
+ $("metric").value="median_ns";$("sort").value="default";
+}
+function show(){
+ let q=$("search").value.toLowerCase().trim(),cat=$("category").value,lead=$("lead").value;
+ const metric=$("metric").value,sort=$("sort").value;
+ const filtered=cases.filter(c=>(!cat||c.category===cat)&&(!lead||c.winner===lead)&&[c.family,c.category,c.size,c.id].join(" ").toLowerCase().includes(q));
+ if(sort==="gap")filtered.sort((a,b)=>Math.abs(Math.log(b.ratio))-Math.abs(Math.log(a.ratio)));
+ else if(sort==="blood")filtered.sort((a,b)=>b.ratio-a.ratio);
+ else if(sort==="zig")filtered.sort((a,b)=>a.ratio-b.ratio);
+ $("info").textContent=filtered.length+" cases · "+metrics[metric][0]+". Bars compare values within each row. Lead and ratio always use median time, or bytes for binary size. Expand a row for all metrics.";
+ $("rows").replaceChildren();
+ for(const c of filtered){
+  const det=document.createElement("details");
+  const k=c.ci?metric:"bytes",b=c.blood[k],z=c.zig[k],max=Math.max(b||0,z||0)||1;
+  const bars='<span class="bars"><i class="Blood" style="width:'+(100*b/max||0)+'%"></i><i class="Zig" style="width:'+(100*z/max||0)+'%"></i></span>';
+  const label=esc(c.size)+(k==="throughput_s"||k==="ns_per_unit"?" · "+esc(c.unit):"");
+  det.innerHTML='<summary class="case"><b>'+esc(c.family)+'<em>'+esc(c.category)+' · '+label+'</em></b>'+bars+'<span class="Blood">'+display(b,k)+'</span><span class="Zig">'+display(z,k)+'</span><span>'+digits(c.ratio,3)+'×<small>'+(c.ci?c.pairs+" pairs":"bytes")+'</small></span><span class="'+c.winner+'">'+c.winner+'</span></summary>';
+  det.ontoggle=()=>{
+   if(det.open&&!det.querySelector(".extra")){
+    const detail=document.createElement("div");detail.className="extra";detail.innerHTML=inspect(c);det.append(detail);
+   }
+  };
+  $("rows").append(det);
+ }
+}
+$("search").oninput=show;
+for(const id of ["category","lead","metric","sort"]) $(id).onchange=show;
+$("clear").onclick=()=>{reset();show()};
+show();
+</script>
+</body>
+</html>

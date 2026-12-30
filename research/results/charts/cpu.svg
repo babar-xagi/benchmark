@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1114" viewBox="0 0 1024 1114" role="img" aria-labelledby="title desc">
+<title id="title">CPU benchmark results</title>
+<desc id="desc">Median milliseconds. Each pair uses its own scale. Shorter is better.</desc>
+<rect width="100%" height="100%" fill="#f6f8fb" rx="14"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#172f42">
+<text x="24" y="36" text-anchor="start" fill="#172f42" font-size="24" font-weight="700">CPU</text>
+<text x="24" y="65" text-anchor="start" fill="#172f42" font-size="16" font-weight="400">Median milliseconds · Shorter is better · Compare bars within each row</text>
+<rect x="732" y="23" width="16" height="16" fill="#b22b50" rx="3"/>
+<text x="756" y="37" text-anchor="start" fill="#172f42" font-size="17" font-weight="700">Blood O3</text>
+<rect x="871" y="23" width="16" height="16" fill="#007667" rx="3"/>
+<text x="895" y="37" text-anchor="start" fill="#172f42" font-size="17" font-weight="700">Zig Fast</text>
+<path d="M24 83 H1000" stroke="#d9e3eb"/>
+<text x="25" y="116" text-anchor="start" fill="#537086" font-size="15" font-weight="700">1</text>
+<text x="76" y="106" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">ALU chain</text>
+<text x="76" y="126" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">100,000</text>
+<rect x="340" y="93" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="106" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.21360</text>
+<rect x="340" y="114" width="516.787" height="15" rx="2" fill="#007667"/>
+<text x="996" y="127" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.21310</text>
+<path d="M24 139 H1000" stroke="#d9e3eb"/>
+<text x="25" y="172" text-anchor="start" fill="#537086" font-size="15" font-weight="700">5</text>
+<text x="76" y="162" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">ALU chain</text>
+<text x="76" y="182" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">500,000</text>
+<rect x="340" y="149" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="162" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">1.00555</text>
+<rect x="340" y="170" width="517.073" height="15" rx="2" fill="#007667"/>
+<text x="996" y="183" text-anchor="end" fill="#007667" font-size="16" font-weight="700">1.00375</text>
+<path d="M24 195 H1000" stroke="#d9e3eb"/>
+<text x="25" y="228" text-anchor="start" fill="#537086" font-size="15" font-weight="700">9</text>
+<text x="76" y="218" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">ALU chain</text>
+<text x="76" y="238" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">2,000,000</text>
+<rect x="340" y="205" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="218" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">3.87995</text>
+<rect x="340" y="226" width="505.370" height="15" rx="2" fill="#007667"/>
+<text x="996" y="239" text-anchor="end" fill="#007667" font-size="16" font-weight="700">3.78535</text>
+<path d="M24 251 H1000" stroke="#d9e3eb"/>
+<text x="25" y="284" text-anchor="start" fill="#537086" font-size="15" font-weight="700">13</text>
+<text x="76" y="274" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Conditional 1.56%</text>
+<text x="76" y="294" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">65,536</text>
+<rect x="340" y="261" width="510.501" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="274" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.04765</text>
+<rect x="340" y="282" width="518.000" height="15" rx="2" fill="#007667"/>
+<text x="996" y="295" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.04835</text>
+<path d="M24 307 H1000" stroke="#d9e3eb"/>
+<text x="25" y="340" text-anchor="start" fill="#537086" font-size="15" font-weight="700">16</text>
+<text x="76" y="330" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Conditional 1.56%</text>
+<text x="76" y="350" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">524,288</text>
+<rect x="340" y="317" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="330" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.50260</text>
+<rect x="340" y="338" width="510.167" height="15" rx="2" fill="#007667"/>
+<text x="996" y="351" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.49500</text>
+<path d="M24 363 H1000" stroke="#d9e3eb"/>
+<text x="25" y="396" text-anchor="start" fill="#537086" font-size="15" font-weight="700">14</text>
+<text x="76" y="386" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Conditional 50%</text>
+<text x="76" y="406" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">65,536</text>
+<rect x="340" y="373" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="386" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.04335</text>
+<rect x="340" y="394" width="504.856" height="15" rx="2" fill="#007667"/>
+<text x="996" y="407" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.04225</text>
+<path d="M24 419 H1000" stroke="#d9e3eb"/>
+<text x="25" y="452" text-anchor="start" fill="#537086" font-size="15" font-weight="700">17</text>
+<text x="76" y="442" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Conditional 50%</text>
+<text x="76" y="462" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">524,288</text>
+<rect x="340" y="429" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="442" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.51625</text>
+<rect x="340" y="450" width="499.538" height="15" rx="2" fill="#007667"/>
+<text x="996" y="463" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.49785</text>
+<path d="M24 475 H1000" stroke="#d9e3eb"/>
+<text x="25" y="508" text-anchor="start" fill="#537086" font-size="15" font-weight="700">15</text>
+<text x="76" y="498" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Conditional ≈100%</text>
+<text x="76" y="518" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">65,536</text>
+<rect x="340" y="485" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="498" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.04350</text>
+<rect x="340" y="506" width="504.901" height="15" rx="2" fill="#007667"/>
+<text x="996" y="519" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.04240</text>
+<path d="M24 531 H1000" stroke="#d9e3eb"/>
+<text x="25" y="564" text-anchor="start" fill="#537086" font-size="15" font-weight="700">18</text>
+<text x="76" y="554" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Conditional ≈100%</text>
+<text x="76" y="574" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">524,288</text>
+<rect x="340" y="541" width="507.241" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="554" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.47855</text>
+<rect x="340" y="562" width="518.000" height="15" rx="2" fill="#007667"/>
+<text x="996" y="575" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.48870</text>
+<path d="M24 587 H1000" stroke="#d9e3eb"/>
+<text x="25" y="620" text-anchor="start" fill="#537086" font-size="15" font-weight="700">4</text>
+<text x="76" y="610" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">FP64 chain</text>
+<text x="76" y="630" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">100,000</text>
+<rect x="340" y="597" width="497.262" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="610" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.22420</text>
+<rect x="340" y="618" width="518.000" height="15" rx="2" fill="#007667"/>
+<text x="996" y="631" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.23355</text>
+<path d="M24 643 H1000" stroke="#d9e3eb"/>
+<text x="25" y="676" text-anchor="start" fill="#537086" font-size="15" font-weight="700">8</text>
+<text x="76" y="666" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">FP64 chain</text>
+<text x="76" y="686" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">500,000</text>
+<rect x="340" y="653" width="502.178" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="666" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">1.03790</text>
+<rect x="340" y="674" width="518.000" height="15" rx="2" fill="#007667"/>
+<text x="996" y="687" text-anchor="end" fill="#007667" font-size="16" font-weight="700">1.07060</text>
+<path d="M24 699 H1000" stroke="#d9e3eb"/>
+<text x="25" y="732" text-anchor="start" fill="#537086" font-size="15" font-weight="700">12</text>
+<text x="76" y="722" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">FP64 chain</text>
+<text x="76" y="742" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">2,000,000</text>
+<rect x="340" y="709" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="722" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">4.21605</text>
+<rect x="340" y="730" width="516.605" height="15" rx="2" fill="#007667"/>
+<text x="996" y="743" text-anchor="end" fill="#007667" font-size="16" font-weight="700">4.20470</text>
+<path d="M24 755 H1000" stroke="#d9e3eb"/>
+<text x="25" y="788" text-anchor="start" fill="#537086" font-size="15" font-weight="700">2</text>
+<text x="76" y="778" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Four lanes</text>
+<text x="76" y="798" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">100,000</text>
+<rect x="340" y="765" width="409.089" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="778" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.25035</text>
+<rect x="340" y="786" width="518.000" height="15" rx="2" fill="#007667"/>
+<text x="996" y="799" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.31700</text>
+<path d="M24 811 H1000" stroke="#d9e3eb"/>
+<text x="25" y="844" text-anchor="start" fill="#537086" font-size="15" font-weight="700">6</text>
+<text x="76" y="834" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Four lanes</text>
+<text x="76" y="854" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">500,000</text>
+<rect x="340" y="821" width="423.117" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="834" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">1.25620</text>
+<rect x="340" y="842" width="518.000" height="15" rx="2" fill="#007667"/>
+<text x="996" y="855" text-anchor="end" fill="#007667" font-size="16" font-weight="700">1.53790</text>
+<path d="M24 867 H1000" stroke="#d9e3eb"/>
+<text x="25" y="900" text-anchor="start" fill="#537086" font-size="15" font-weight="700">10</text>
+<text x="76" y="890" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Four lanes</text>
+<text x="76" y="910" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">2,000,000</text>
+<rect x="340" y="877" width="408.129" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="890" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">4.72965</text>
+<rect x="340" y="898" width="518.000" height="15" rx="2" fill="#007667"/>
+<text x="996" y="911" text-anchor="end" fill="#007667" font-size="16" font-weight="700">6.00290</text>
+<path d="M24 923 H1000" stroke="#d9e3eb"/>
+<text x="25" y="956" text-anchor="start" fill="#537086" font-size="15" font-weight="700">3</text>
+<text x="76" y="946" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Integer division</text>
+<text x="76" y="966" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">100,000</text>
+<rect x="340" y="933" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="946" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">1.10240</text>
+<rect x="340" y="954" width="501.507" height="15" rx="2" fill="#007667"/>
+<text x="996" y="967" text-anchor="end" fill="#007667" font-size="16" font-weight="700">1.06730</text>
+<path d="M24 979 H1000" stroke="#d9e3eb"/>
+<text x="25" y="1012" text-anchor="start" fill="#537086" font-size="15" font-weight="700">7</text>
+<text x="76" y="1002" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Integer division</text>
+<text x="76" y="1022" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">500,000</text>
+<rect x="340" y="989" width="515.511" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="1002" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">5.12640</text>
+<rect x="340" y="1010" width="518.000" height="15" rx="2" fill="#007667"/>
+<text x="996" y="1023" text-anchor="end" fill="#007667" font-size="16" font-weight="700">5.15115</text>
+<path d="M24 1035 H1000" stroke="#d9e3eb"/>
+<text x="25" y="1068" text-anchor="start" fill="#537086" font-size="15" font-weight="700">11</text>
+<text x="76" y="1058" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Integer division</text>
+<text x="76" y="1078" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">2,000,000</text>
+<rect x="340" y="1045" width="515.533" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="1058" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">20.06770</text>
+<rect x="340" y="1066" width="518.000" height="15" rx="2" fill="#007667"/>
+<text x="996" y="1079" text-anchor="end" fill="#007667" font-size="16" font-weight="700">20.16375</text>
+</g>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="554" viewBox="0 0 1024 554" role="img" aria-labelledby="title desc">
+<title id="title">Async benchmark results</title>
+<desc id="desc">Median milliseconds. Each pair uses its own scale. Shorter is better.</desc>
+<rect width="100%" height="100%" fill="#f6f8fb" rx="14"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#172f42">
+<text x="24" y="36" text-anchor="start" fill="#172f42" font-size="24" font-weight="700">Async</text>
+<text x="24" y="65" text-anchor="start" fill="#172f42" font-size="16" font-weight="400">Median milliseconds · Shorter is better · Compare bars within each row</text>
+<rect x="732" y="23" width="16" height="16" fill="#b22b50" rx="3"/>
+<text x="756" y="37" text-anchor="start" fill="#172f42" font-size="17" font-weight="700">Blood O3</text>
+<rect x="871" y="23" width="16" height="16" fill="#007667" rx="3"/>
+<text x="895" y="37" text-anchor="start" fill="#172f42" font-size="17" font-weight="700">Zig Fast</text>
+<path d="M24 83 H1000" stroke="#d9e3eb"/>
+<text x="25" y="116" text-anchor="start" fill="#537086" font-size="15" font-weight="700">163</text>
+<text x="76" y="106" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Nonblocking datagrams</text>
+<text x="76" y="126" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">1 lane / 256 packets</text>
+<rect x="340" y="93" width="507.195" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="106" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.27930</text>
+<rect x="340" y="114" width="518.000" height="15" rx="2" fill="#007667"/>
+<text x="996" y="127" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.28525</text>
+<path d="M24 139 H1000" stroke="#d9e3eb"/>
+<text x="25" y="172" text-anchor="start" fill="#537086" font-size="15" font-weight="700">164</text>
+<text x="76" y="162" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Nonblocking datagrams</text>
+<text x="76" y="182" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">1 lane / 2,048 packets</text>
+<rect x="340" y="149" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="162" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">2.27365</text>
+<rect x="340" y="170" width="516.439" height="15" rx="2" fill="#007667"/>
+<text x="996" y="183" text-anchor="end" fill="#007667" font-size="16" font-weight="700">2.26680</text>
+<path d="M24 195 H1000" stroke="#d9e3eb"/>
+<text x="25" y="228" text-anchor="start" fill="#537086" font-size="15" font-weight="700">165</text>
+<text x="76" y="218" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Nonblocking datagrams</text>
+<text x="76" y="238" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">4 lanes / 256 packets</text>
+<rect x="340" y="205" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="218" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.27125</text>
+<rect x="340" y="226" width="512.748" height="15" rx="2" fill="#007667"/>
+<text x="996" y="239" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.26850</text>
+<path d="M24 251 H1000" stroke="#d9e3eb"/>
+<text x="25" y="284" text-anchor="start" fill="#537086" font-size="15" font-weight="700">166</text>
+<text x="76" y="274" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Nonblocking datagrams</text>
+<text x="76" y="294" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">4 lanes / 2,048 packets</text>
+<rect x="340" y="261" width="512.647" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="274" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">2.21705</text>
+<rect x="340" y="282" width="518.000" height="15" rx="2" fill="#007667"/>
+<text x="996" y="295" text-anchor="end" fill="#007667" font-size="16" font-weight="700">2.24020</text>
+<path d="M24 307 H1000" stroke="#d9e3eb"/>
+<text x="25" y="340" text-anchor="start" fill="#537086" font-size="15" font-weight="700">167</text>
+<text x="76" y="330" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Nonblocking datagrams</text>
+<text x="76" y="350" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">16 lanes / 256 packets</text>
+<rect x="340" y="317" width="516.680" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="330" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.29365</text>
+<rect x="340" y="338" width="518.000" height="15" rx="2" fill="#007667"/>
+<text x="996" y="351" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.29440</text>
+<path d="M24 363 H1000" stroke="#d9e3eb"/>
+<text x="25" y="396" text-anchor="start" fill="#537086" font-size="15" font-weight="700">168</text>
+<text x="76" y="386" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Nonblocking datagrams</text>
+<text x="76" y="406" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">16 lanes / 2,048 packets</text>
+<rect x="340" y="373" width="512.116" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="386" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">2.29325</text>
+<rect x="340" y="394" width="518.000" height="15" rx="2" fill="#007667"/>
+<text x="996" y="407" text-anchor="end" fill="#007667" font-size="16" font-weight="700">2.31960</text>
+<path d="M24 419 H1000" stroke="#d9e3eb"/>
+<text x="25" y="452" text-anchor="start" fill="#537086" font-size="15" font-weight="700">169</text>
+<text x="76" y="442" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Nonblocking datagrams</text>
+<text x="76" y="462" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">32 lanes / 256 packets</text>
+<rect x="340" y="429" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="442" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">0.32000</text>
+<rect x="340" y="450" width="493.962" height="15" rx="2" fill="#007667"/>
+<text x="996" y="463" text-anchor="end" fill="#007667" font-size="16" font-weight="700">0.30515</text>
+<path d="M24 475 H1000" stroke="#d9e3eb"/>
+<text x="25" y="508" text-anchor="start" fill="#537086" font-size="15" font-weight="700">170</text>
+<text x="76" y="498" text-anchor="start" fill="#172f42" font-size="16" font-weight="700">Nonblocking datagrams</text>
+<text x="76" y="518" text-anchor="start" fill="#405e71" font-size="15" font-weight="400">32 lanes / 2,048 packets</text>
+<rect x="340" y="485" width="518.000" height="15" rx="2" fill="#b22b50"/>
+<text x="996" y="498" text-anchor="end" fill="#b22b50" font-size="16" font-weight="700">2.61275</text>
+<rect x="340" y="506" width="514.154" height="15" rx="2" fill="#007667"/>
+<text x="996" y="519" text-anchor="end" fill="#007667" font-size="16" font-weight="700">2.59335</text>
+</g>
+</svg>

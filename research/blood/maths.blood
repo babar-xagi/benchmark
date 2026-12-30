@@ -1,0 +1,86 @@
+namespace bloodlang
+
+// The driver uses disjoint buffers and a multiple of four for vector operations.
+@export("bench_fp")
+@overflow(wrap)
+pub fn fp(op: u64, a: [f64], b: [f64], mut c: [f64]) -> f64 {
+    let total = 0.0
+    let n = a.len()
+    if op == 0 {
+        for i in 0u64..n { total = total + a[i]*b[i] }
+    } else if op == 1 {
+        for i in 0u64..n { c[i] = (a[i]*a[i] + 2.0)*a[i] + b[i] }
+    } else if op == 2 {
+        for i in 1u64..(n-1) { c[i] = (a[i-1]+2.0*a[i]+a[i+1])*0.25 }
+    } else if op == 3 {
+        for i in 0u64..n { c[i] = a[i]+b[i] }
+    } else if op == 4 {
+        for i in 0u64..n { c[i] = a[i]*b[i] }
+    } else {
+        let i = 0u64
+        let k = std.simd.f64x4.splat(3.0)
+        while i < n {
+            let av = std.simd.f64x4.load_slice(a, i)
+            let bv = std.simd.f64x4.load_slice(b, i)
+            let out = if op == 5 { av + bv } else if op == 6 { av * bv } else { av + k*bv }
+            std.simd.f64x4.store_slice(out, mut c, i)
+            i = i + 4
+        }
+    }
+    total
+}
+
+extern service Posix {
+    fn rd(fd: i32, @ptr mut dst: [u8], count: u64) -> i64 = "read"
+    fn wr(fd: i32, @ptr src: [u8], count: u64) -> i64 = "write"
+}
+
+@export("bench_transfer")
+@overflow(wrap)
+pub fn transfer(op: u64, fd: i32, chunk: u64, src: [u8], mut dst: [u8]) -> u64 {
+    provide { Posix } {
+        let at = 0u64
+        while at < src.len() {
+            let end = at + chunk
+            let pos = at
+            if op != 0 {
+                while pos < end {
+                    let r = Posix.wr(fd, src[pos..end], end-pos)
+                    if r <= 0 { return 0 }
+                    pos = pos + r.to_u64()
+                }
+            }
+            if op != 1 {
+                pos = at
+                while pos < end {
+                    let r = Posix.rd(fd, mut dst[pos..end], end-pos)
+                    if r <= 0 { return 0 }
+                    pos = pos + r.to_u64()
+                }
+            }
+            at = end
+        }
+        at
+    }
+}
+
+// Cooperative, nonblocking datagram pump. Each lane owns two connected sockets.
+@export("bench_pump")
+@overflow(wrap)
+pub fn pump(base: i32, lanes: u64, src: [u8], mut dst: [u8]) -> u64 {
+    provide { Posix } {
+        let sent = 0u64
+        let got = 0u64
+        while got < src.len() {
+            while sent < src.len() && sent - got < lanes*1024 {
+                let tx = base + (2*((sent/256)%lanes)).to_i32()
+                if Posix.wr(tx, src[sent..sent+256], 256) == 256 { sent = sent + 256 } else { break }
+            }
+            if got < sent {
+                let rx = base + (2*((got/256)%lanes)).to_i32() + 1
+                if Posix.rd(rx, mut dst[got..got+256], 256) == 256 { got = got + 256 }
+            }
+        }
+        got
+    }
+}

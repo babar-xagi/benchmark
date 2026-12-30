@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="758" viewBox="0 0 960 758">
+<title>Relative throughput on a log scale</title>
+<rect width="100%" height="100%" fill="#f7f9fc" rx="12"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#163244" font-size="16">
+<text x="22" y="34" font-size="22" font-weight="bold">Relative throughput by category</text>
+<text x="22" y="62">Equal family weights · log scale · whiskers show 95% paired intervals</text>
+<path d="M510 77 V730" stroke="#90a4b2"/>
+<text x="22" y="96">Algorithms</text>
+<rect x="505.58" y="83" width="4.42" height="16" fill="#64778b" opacity="0.65"/>
+<path d="M503.24 91 H507.72" stroke="#172f42" stroke-width="2"/>
+<circle cx="505.58" cy="91" r="4" fill="#64778b"/>
+<text x="938" text-anchor="end" y="96">0.97× · Mixed</text>
+<text x="22" y="132">Applications</text>
+<rect x="510.00" y="119" width="65.22" height="16" fill="#b32d54" opacity="0.65"/>
+<path d="M573.22 127 H577.08" stroke="#172f42" stroke-width="2"/>
+<circle cx="575.22" cy="127" r="4" fill="#b32d54"/>
+<text x="938" text-anchor="end" y="132">1.47× · Blood</text>
+<text x="22" y="168">Async</text>
+<rect x="510.00" y="155" width="1.44" height="16" fill="#64778b" opacity="0.65"/>
+<path d="M508.85 163 H514.20" stroke="#172f42" stroke-width="2"/>
+<circle cx="511.44" cy="163" r="4" fill="#64778b"/>
+<text x="938" text-anchor="end" y="168">1.01× · Mixed</text>
+<text x="22" y="204">Build</text>
+<rect x="242.37" y="191" width="267.63" height="16" fill="#08796a" opacity="0.65"/>
+<path d="M240.00 199 H243.87" stroke="#172f42" stroke-width="2"/>
+<circle cx="242.37" cy="199" r="4" fill="#08796a"/>
+<text x="938" text-anchor="end" y="204">0.21× · Zig</text>
+<text x="22" y="240">CPU</text>
+<rect x="510.00" y="227" width="5.82" height="16" fill="#64778b" opacity="0.65"/>
+<path d="M512.45 235 H518.20" stroke="#172f42" stroke-width="2"/>
+<circle cx="515.82" cy="235" r="4" fill="#64778b"/>
+<text x="938" text-anchor="end" y="240">1.03× · Mixed</text>
+<text x="22" y="276">Concurrency</text>
+<rect x="509.22" y="263" width="0.78" height="16" fill="#64778b" opacity="0.65"/>
+<path d="M506.00 271 H512.22" stroke="#172f42" stroke-width="2"/>
+<circle cx="509.22" cy="271" r="4" fill="#64778b"/>
+<text x="938" text-anchor="end" y="276">1.00× · Mixed</text>
+<text x="22" y="312">Containers</text>
+<rect x="508.66" y="299" width="1.34" height="16" fill="#64778b" opacity="0.65"/>
+<path d="M506.39 307 H511.36" stroke="#172f42" stroke-width="2"/>
+<circle cx="508.66" cy="307" r="4" fill="#64778b"/>
+<text x="938" text-anchor="end" y="312">0.99× · Mixed</text>
+<text x="22" y="348">File I/O</text>
+<rect x="509.90" y="335" width="0.10" height="16" fill="#64778b" opacity="0.65"/>
+<path d="M506.52 343 H513.79" stroke="#172f42" stroke-width="2"/>
+<circle cx="509.90" cy="343" r="4" fill="#64778b"/>
+<text x="938" text-anchor="end" y="348">1.00× · Mixed</text>
+<text x="22" y="384">Math</text>
+<rect x="510.00" y="371" width="28.19" height="16" fill="#b32d54" opacity="0.65"/>
+<path d="M535.52 379 H540.03" stroke="#172f42" stroke-width="2"/>
+<circle cx="538.19" cy="379" r="4" fill="#b32d54"/>
+<text x="938" text-anchor="end" y="384">1.18× · Blood</text>
+<text x="22" y="420">Matrix</text>
+<rect x="510.00" y="407" width="1.58" height="16" fill="#64778b" opacity="0.65"/>
+<path d="M509.30 415 H514.21" stroke="#172f42" stroke-width="2"/>
+<circle cx="511.58" cy="415" r="4" fill="#64778b"/>
+<text x="938" text-anchor="end" y="420">1.01× · Mixed</text>
+<text x="22" y="456">Memory</text>
+<rect x="510.00" y="443" width="9.30" height="16" fill="#b32d54" opacity="0.65"/>
+<path d="M516.96 451 H521.78" stroke="#172f42" stroke-width="2"/>
+<circle cx="519.30" cy="451" r="4" fill="#b32d54"/>
+<text x="938" text-anchor="end" y="456">1.06× · Blood</text>
+<text x="22" y="492">Networking</text>
+<rect x="506.79" y="479" width="3.21" height="16" fill="#64778b" opacity="0.65"/>
+<path d="M503.83 487 H513.85" stroke="#172f42" stroke-width="2"/>
+<circle cx="506.79" cy="487" r="4" fill="#64778b"/>
+<text x="938" text-anchor="end" y="492">0.98× · Mixed</text>
+<text x="22" y="528">Optimization</text>
+<rect x="510.00" y="515" width="36.53" height="16" fill="#b32d54" opacity="0.65"/>
+<path d="M542.62 523 H551.31" stroke="#172f42" stroke-width="2"/>
+<circle cx="546.53" cy="523" r="4" fill="#b32d54"/>
+<text x="938" text-anchor="end" y="528">1.24× · Blood</text>
+<text x="22" y="564">SIMD</text>
+<rect x="475.57" y="551" width="34.43" height="16" fill="#08796a" opacity="0.65"/>
+<path d="M471.60 559 H479.81" stroke="#172f42" stroke-width="2"/>
+<circle cx="475.57" cy="559" r="4" fill="#08796a"/>
+<text x="938" text-anchor="end" y="564">0.82× · Zig</text>
+<text x="22" y="600">Scalability</text>
+<rect x="508.31" y="587" width="1.69" height="16" fill="#64778b" opacity="0.65"/>
+<path d="M505.42 595 H511.65" stroke="#172f42" stroke-width="2"/>
+<circle cx="508.31" cy="595" r="4" fill="#64778b"/>
+<text x="938" text-anchor="end" y="600">0.99× · Mixed</text>
+<text x="22" y="636">Startup</text>
+<rect x="510.00" y="623" width="19.77" height="16" fill="#b32d54" opacity="0.65"/>
+<path d="M518.10 631 H539.02" stroke="#172f42" stroke-width="2"/>
+<circle cx="529.77" cy="631" r="4" fill="#b32d54"/>
+<text x="938" text-anchor="end" y="636">1.12× · Blood</text>
+<text x="22" y="672">Stress</text>
+<rect x="510.00" y="659" width="91.59" height="16" fill="#b32d54" opacity="0.65"/>
+<path d="M599.30 667 H605.81" stroke="#172f42" stroke-width="2"/>
+<circle cx="601.59" cy="667" r="4" fill="#b32d54"/>
+<text x="938" text-anchor="end" y="672">1.72× · Blood</text>
+<text x="22" y="708">Strings</text>
+<rect x="510.00" y="695" width="140.23" height="16" fill="#b32d54" opacity="0.65"/>
+<path d="M646.06 703 H652.16" stroke="#172f42" stroke-width="2"/>
+<circle cx="650.23" cy="703" r="4" fill="#b32d54"/>
+<text x="938" text-anchor="end" y="708">2.28× · Blood</text>
+<text x="220" y="748">← Zig faster</text>
+<text x="510" text-anchor="middle" y="748">1×</text>
+<text x="780" text-anchor="end" y="748">Blood faster →</text>
+</g></svg>

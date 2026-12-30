@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="584" viewBox="0 0 960 584" role="img" aria-labelledby="title description">
+<title id="title">FP64 matrix multiplication</title>
+<desc id="description">GFLOP/s for square matrices  ·  Higher is faster</desc>
+<rect width="100%" height="100%" rx="14" fill="#f6f8fb"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#142b41">
+<text x="26" y="36.00" text-anchor="start" font-size="23" font-weight="700">FP64 matrix multiplication</text>
+<text x="26" y="64.00" text-anchor="start" font-size="15" font-weight="400">GFLOP/s for square matrices  ·  Higher is faster</text>
+<rect x="525" y="25.00" width="16.00" height="16" rx="2" fill="#b62d51"/>
+<text x="549" y="39.00" text-anchor="start" font-size="16" font-weight="700">Blood O3</text>
+<rect x="669" y="25.00" width="16.00" height="16" rx="2" fill="#4462b3"/>
+<text x="693" y="39.00" text-anchor="start" font-size="16" font-weight="700">Zig Safe</text>
+<rect x="813" y="25.00" width="16.00" height="16" rx="2" fill="#007965"/>
+<text x="837" y="39.00" text-anchor="start" font-size="16" font-weight="700">Zig Fast</text>
+<rect x="26" y="77.00" width="906.00" height="1" rx="2" fill="#d6dfe8"/>
+<text x="26" y="123.00" text-anchor="start" font-size="16" font-weight="700">256 × 256 · IJK</text>
+<rect x="222" y="86.00" width="79.95" height="15" rx="2" fill="#b62d51"/>
+<text x="312" y="99.00" text-anchor="start" font-size="15" font-weight="400">1.27</text>
+<rect x="222" y="108.00" width="83.61" height="15" rx="2" fill="#4462b3"/>
+<text x="316" y="121.00" text-anchor="start" font-size="15" font-weight="400">1.33</text>
+<rect x="222" y="130.00" width="89.21" height="15" rx="2" fill="#007965"/>
+<text x="321" y="143.00" text-anchor="start" font-size="15" font-weight="400">1.42</text>
+<rect x="26" y="159.00" width="906.00" height="1" rx="2" fill="#d6dfe8"/>
+<text x="26" y="205.00" text-anchor="start" font-size="16" font-weight="700">256 × 256 · IKJ</text>
+<rect x="222" y="168.00" width="621.00" height="15" rx="2" fill="#b62d51"/>
+<text x="853" y="181.00" text-anchor="start" font-size="15" font-weight="400">9.89</text>
+<rect x="222" y="190.00" width="148.78" height="15" rx="2" fill="#4462b3"/>
+<text x="381" y="203.00" text-anchor="start" font-size="15" font-weight="400">2.37</text>
+<rect x="222" y="212.00" width="272.47" height="15" rx="2" fill="#007965"/>
+<text x="504" y="225.00" text-anchor="start" font-size="15" font-weight="400">4.34</text>
+<rect x="26" y="241.00" width="906.00" height="1" rx="2" fill="#d6dfe8"/>
+<text x="26" y="287.00" text-anchor="start" font-size="16" font-weight="700">256 × 256 · Tile32</text>
+<rect x="222" y="250.00" width="218.85" height="15" rx="2" fill="#b62d51"/>
+<text x="451" y="263.00" text-anchor="start" font-size="15" font-weight="400">3.49</text>
+<rect x="222" y="272.00" width="130.26" height="15" rx="2" fill="#4462b3"/>
+<text x="362" y="285.00" text-anchor="start" font-size="15" font-weight="400">2.07</text>
+<rect x="222" y="294.00" width="264.36" height="15" rx="2" fill="#007965"/>
+<text x="496" y="307.00" text-anchor="start" font-size="15" font-weight="400">4.21</text>
+<rect x="26" y="323.00" width="906.00" height="1" rx="2" fill="#d6dfe8"/>
+<text x="26" y="369.00" text-anchor="start" font-size="16" font-weight="700">512 × 512 · IJK</text>
+<rect x="222" y="332.00" width="79.16" height="15" rx="2" fill="#b62d51"/>
+<text x="311" y="345.00" text-anchor="start" font-size="15" font-weight="400">1.26</text>
+<rect x="222" y="354.00" width="79.14" height="15" rx="2" fill="#4462b3"/>
+<text x="311" y="367.00" text-anchor="start" font-size="15" font-weight="400">1.26</text>
+<rect x="222" y="376.00" width="81.15" height="15" rx="2" fill="#007965"/>
+<text x="313" y="389.00" text-anchor="start" font-size="15" font-weight="400">1.29</text>
+<rect x="26" y="405.00" width="906.00" height="1" rx="2" fill="#d6dfe8"/>
+<text x="26" y="451.00" text-anchor="start" font-size="16" font-weight="700">512 × 512 · IKJ</text>
+<rect x="222" y="414.00" width="605.62" height="15" rx="2" fill="#b62d51"/>
+<text x="838" y="427.00" text-anchor="start" font-size="15" font-weight="400">9.65</text>
+<rect x="222" y="436.00" width="145.98" height="15" rx="2" fill="#4462b3"/>
+<text x="378" y="449.00" text-anchor="start" font-size="15" font-weight="400">2.33</text>
+<rect x="222" y="458.00" width="256.01" height="15" rx="2" fill="#007965"/>
+<text x="488" y="471.00" text-anchor="start" font-size="15" font-weight="400">4.08</text>
+<rect x="26" y="487.00" width="906.00" height="1" rx="2" fill="#d6dfe8"/>
+<text x="26" y="533.00" text-anchor="start" font-size="16" font-weight="700">512 × 512 · Tile32</text>
+<rect x="222" y="496.00" width="214.14" height="15" rx="2" fill="#b62d51"/>
+<text x="446" y="509.00" text-anchor="start" font-size="15" font-weight="400">3.41</text>
+<rect x="222" y="518.00" width="131.08" height="15" rx="2" fill="#4462b3"/>
+<text x="363" y="531.00" text-anchor="start" font-size="15" font-weight="400">2.09</text>
+<rect x="222" y="540.00" width="263.65" height="15" rx="2" fill="#007965"/>
+<text x="496" y="553.00" text-anchor="start" font-size="15" font-weight="400">4.20</text>
+</g>
+</svg>

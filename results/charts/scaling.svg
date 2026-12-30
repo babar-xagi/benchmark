@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title description">
+<title id="title">Parallel speedup</title>
+<desc id="description">Multiple of each build’s one-worker throughput  ·  Higher is faster</desc>
+<rect width="100%" height="100%" rx="14" fill="#f6f8fb"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#142b41">
+<text x="26" y="36.00" text-anchor="start" font-size="23" font-weight="700">Parallel speedup</text>
+<text x="26" y="64.00" text-anchor="start" font-size="15" font-weight="400">Multiple of each build’s one-worker throughput  ·  Higher is faster</text>
+<rect x="525" y="25.00" width="16.00" height="16" rx="2" fill="#b62d51"/>
+<text x="549" y="39.00" text-anchor="start" font-size="16" font-weight="700">Blood O3</text>
+<rect x="669" y="25.00" width="16.00" height="16" rx="2" fill="#4462b3"/>
+<text x="693" y="39.00" text-anchor="start" font-size="16" font-weight="700">Zig Safe</text>
+<rect x="813" y="25.00" width="16.00" height="16" rx="2" fill="#007965"/>
+<text x="837" y="39.00" text-anchor="start" font-size="16" font-weight="700">Zig Fast</text>
+<rect x="26" y="77.00" width="906.00" height="1" rx="2" fill="#d6dfe8"/>
+<text x="26" y="123.00" text-anchor="start" font-size="16" font-weight="700">1 worker</text>
+<rect x="222" y="86.00" width="89.32" height="15" rx="2" fill="#b62d51"/>
+<text x="321" y="99.00" text-anchor="start" font-size="15" font-weight="400">1.00</text>
+<rect x="222" y="108.00" width="89.32" height="15" rx="2" fill="#4462b3"/>
+<text x="321" y="121.00" text-anchor="start" font-size="15" font-weight="400">1.00</text>
+<rect x="222" y="130.00" width="89.32" height="15" rx="2" fill="#007965"/>
+<text x="321" y="143.00" text-anchor="start" font-size="15" font-weight="400">1.00</text>
+<rect x="26" y="159.00" width="906.00" height="1" rx="2" fill="#d6dfe8"/>
+<text x="26" y="205.00" text-anchor="start" font-size="16" font-weight="700">2 workers</text>
+<rect x="222" y="168.00" width="176.73" height="15" rx="2" fill="#b62d51"/>
+<text x="409" y="181.00" text-anchor="start" font-size="15" font-weight="400">1.98</text>
+<rect x="222" y="190.00" width="176.58" height="15" rx="2" fill="#4462b3"/>
+<text x="409" y="203.00" text-anchor="start" font-size="15" font-weight="400">1.98</text>
+<rect x="222" y="212.00" width="175.71" height="15" rx="2" fill="#007965"/>
+<text x="408" y="225.00" text-anchor="start" font-size="15" font-weight="400">1.97</text>
+<rect x="26" y="241.00" width="906.00" height="1" rx="2" fill="#d6dfe8"/>
+<text x="26" y="287.00" text-anchor="start" font-size="16" font-weight="700">4 workers</text>
+<rect x="222" y="250.00" width="339.86" height="15" rx="2" fill="#b62d51"/>
+<text x="572" y="263.00" text-anchor="start" font-size="15" font-weight="400">3.80</text>
+<rect x="222" y="272.00" width="341.44" height="15" rx="2" fill="#4462b3"/>
+<text x="573" y="285.00" text-anchor="start" font-size="15" font-weight="400">3.82</text>
+<rect x="222" y="294.00" width="337.00" height="15" rx="2" fill="#007965"/>
+<text x="569" y="307.00" text-anchor="start" font-size="15" font-weight="400">3.77</text>
+<rect x="26" y="323.00" width="906.00" height="1" rx="2" fill="#d6dfe8"/>
+<text x="26" y="369.00" text-anchor="start" font-size="16" font-weight="700">8 workers</text>
+<rect x="222" y="332.00" width="610.20" height="15" rx="2" fill="#b62d51"/>
+<text x="842" y="345.00" text-anchor="start" font-size="15" font-weight="400">6.83</text>
+<rect x="222" y="354.00" width="621.00" height="15" rx="2" fill="#4462b3"/>
+<text x="853" y="367.00" text-anchor="start" font-size="15" font-weight="400">6.95</text>
+<rect x="222" y="376.00" width="619.15" height="15" rx="2" fill="#007965"/>
+<text x="851" y="389.00" text-anchor="start" font-size="15" font-weight="400">6.93</text>
+</g>
+</svg>

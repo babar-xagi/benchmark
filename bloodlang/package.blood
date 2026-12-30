@@ -1,0 +1,6 @@
+Package {
+    name: "bloodlang"
+    version: "0.1.0"
+    entry: "bloodlang.main"
+    ffi: Ffi { symbols: ["bench_*"] }
+}
